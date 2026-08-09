@@ -279,9 +279,7 @@ See `backend/app/services/notification_service.py` for integration points.
 4. Push to the branch
 5. Create a Pull Request
 
-## 📄 License
 
-MIT License - see LICENSE file for details
 
 ## 🐛 Known Issues & TODOs
 
