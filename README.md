@@ -290,13 +290,6 @@ MIT License - see LICENSE file for details
 - SMS gateway integration pending API key configuration
 - Model retraining pipeline is logged but not automated
 
-## 📞 Support
 
-For issues and questions:
-- GitHub Issues: [Create an issue]
-- Email: support@farmpulse.ai
-- Documentation: See `docs/` folder
-
----
 
 **Built with ❤️ for farmers and veterinarians**
